@@ -1,7 +1,3 @@
-# Contributor Guide
-
-## Getting started
-
 ### Machine setup
 To work with on this project you will need next tools installed on your machine:
         
@@ -28,4 +24,15 @@ To be compeleted ...
 
 
 ### Submitting a pull request
-To be compeleted ...
+- Better choose an issue with `good first issue` label.
+
+- Make sure that your `main` branch is up to date by running:
+```
+git pull origin main
+```
+
+- Create branch directly from the assigned to you issue
+
+- After changes have been done, open pull request and assign someone from authors () as a reviewer
+
+- Wait until you changes will be reviewed, and then follow insturctions provided by your reviewer
