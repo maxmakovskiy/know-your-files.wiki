@@ -1,20 +1,20 @@
 Index file must follow this format : 
 ```
 docNames \n
-<docName1.txt> <docName2.txt> ... \n
+[docName1.txt] [docName2.txt] [...] \n
 numOfDocs \n
-<number of document file > \n
+[number of document file] \n
 vocabSize \n
-<number of every word amont all files> \n
+[number of every word amont all files] \n
 vocabulary \n
-<word1> <word2> <word3> <word4> <word5> ... \n
+[word1] [word2] [word3] [word4] [word5] ... \n
 matrixScores \n
-nRows : <number of row> \n
-nCols : <number of colon> \n
+nRows : [number of row] \n
+nCols : [number of colon] \n
 Indices \n
-<>
+[]
 Data \n
-<>
+[]
 ```
 
 ### Example of index file content : 
