@@ -1,4 +1,24 @@
-# Example of index file content
+Index file must follow this format : 
+```
+docNames \n
+<docName1.txt> <docName2.txt> ... \n
+numOfDocs \n
+<>
+vocabSize \n
+<>
+vocabulary \n
+<>
+matrixScores \n
+nRows : <> \n
+nCols : <> \n
+Indices
+0 : 0, 6, 7, 9, 13
+1 : 0, 1, 2, 8, 11, 12
+2 : 3, 4, 5, 7, 10
+Data
+```
+
+### Example of index file content : 
 
 ```
 docNames
