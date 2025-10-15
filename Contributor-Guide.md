@@ -20,8 +20,18 @@ git clone https://github.com/maxmakovskiy/dai_practicalwork1_liao_makovskyi_wu.g
 
 
 ### Installing and building
-To be compeleted ...
 
+Installing dependencies could be done with:
+```
+mvn dependency:go-offline 
+```
+
+To package application:
+```
+mvn clean package
+```
+
+Although, repo includes config files for Intellij Idea that define running configuration.
 
 ### Submitting a pull request
 - Better choose an issue with `good first issue` label.
