@@ -2,7 +2,6 @@
 
 ```
 docNames
-
 file1.txt file2.txt file3.txt 
 numOfDocs
 3
