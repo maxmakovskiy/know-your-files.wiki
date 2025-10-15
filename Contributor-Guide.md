@@ -34,14 +34,13 @@ mvn clean package
 Although, repo includes config files for Intellij Idea that define running configuration.
 
 ### Submitting a pull request
-- Better choose an issue with `good first issue` label.
+- Make a fork
 
-- Make sure that your `main` branch is up to date by running:
-```
-git pull origin main
-```
+- Choose an issue with `good first issue` label
 
-- Create branch directly from the assigned to you issue
+- Make sure that your `main` branch is sync and up to date
+
+- Create branch
 
 - After changes have been done, open pull request and assign someone from authors as a reviewer
 
