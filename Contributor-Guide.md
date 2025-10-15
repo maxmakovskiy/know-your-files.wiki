@@ -33,15 +33,6 @@ git pull origin main
 
 - Create branch directly from the assigned to you issue
 
-- After changes have been done, open pull request and assign someone from authors () as a reviewer
+- After changes have been done, open pull request and assign someone from authors as a reviewer
 
 - Wait until you changes will be reviewed
-
-- If your PR has been aproved, but a merge is not possible then you need to rebase your branch on main with:
-```
-git rebase -i main
-```
-And then force push your rebased branch with:
-```
-git push -f origin [name of your branch]
-```
