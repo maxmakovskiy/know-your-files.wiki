@@ -1,7 +1,6 @@
 ### Intro
 
 Derived from [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
-For the moment I am proposing to keep the next convention.
 
 ### For branches
 Name your branch:
