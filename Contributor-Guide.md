@@ -33,6 +33,13 @@ mvn clean package
 
 Although, repo includes config files for Intellij Idea that define running configuration.
 
+### Recommended
+Install git hook for [spotless (code formatter)](https://github.com/diffplug/spotless/tree/main/plugin-maven#java) with:
+```
+mvn spotless:install-git-pre-push-hook 
+```
+it will run `mvn spotless:check` + `mvn spotless:apply` (if issues are found) each time you push your branch.
+
 ### Submitting a pull request
 - Make a fork
 
